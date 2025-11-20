@@ -39,7 +39,8 @@ def build_executable():
         "--onedir",     # 打包到单个目录
         "--windowed",   # 窗口模式(无控制台)
         "--name", "ComfyUI-WMD",  # 可执行文件名改为ComfyUI-WMD
-        "--icon", "NONE",  # 不使用图标
+        "--icon", "app_icon.ico",  # 使用自定义图标
+        "--add-data", "app_icon.ico;.",  # 添加图标文件到打包目录
         str(script_path)
     ]
     
@@ -80,7 +81,8 @@ def build_single_file():
         "--onefile",     # 打包为单个文件
         "--windowed",    # 窗口模式(无控制台)
         "--name", "ComfyUI-WMD",  # 可执行文件名改为ComfyUI-WMD
-        "--icon", "NONE",  # 不使用图标
+        "--icon", "app_icon.ico",  # 使用自定义图标
+        "--add-data", "app_icon.ico;.",  # 添加图标文件到打包目录
         str(script_path)
     ]
     

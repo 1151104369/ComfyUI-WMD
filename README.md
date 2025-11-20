@@ -16,6 +16,8 @@ ComfyUI-WorkflowModelDownloader
 
 ## 界面说明
 
+![ComfyUI-WMD 界面截图](image/main.png)
+
 ### 下载配置区域
 
 1. **工作流目录**：选择工作流文件所在的目录
