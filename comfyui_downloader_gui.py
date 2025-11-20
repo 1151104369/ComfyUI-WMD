@@ -24,6 +24,12 @@ class ComfyUIDownloaderGUI:
         self.root.title("ComfyUI 工作流模型下载器")
         self.root.geometry("885x710")
         
+<<<<<<< HEAD
+        # 设置窗口图标
+        self.set_window_icon()
+        
+=======
+>>>>>>> 243eaa52a2752c94a13094706b1d7ec1b5515abf
         # 下载状态
         self.downloading = False
         self.fetching_sizes = False
@@ -212,6 +218,30 @@ class ComfyUIDownloaderGUI:
         # 存储模型数据
         self.models = []
     
+<<<<<<< HEAD
+    def set_window_icon(self):
+        """设置窗口图标"""
+        try:
+            # 尝试加载图标文件
+            icon_path = Path(__file__).parent / "app_icon.ico"
+            
+            # 检查是否在打包环境中
+            if getattr(sys, 'frozen', False):
+                # 打包后的exe环境
+                icon_path = Path(sys._MEIPASS) / "app_icon.ico"
+            
+            # 检查图标文件是否存在
+            if icon_path.exists():
+                self.root.iconbitmap(str(icon_path))
+            else:
+                print(f"图标文件不存在: {icon_path}")
+        except Exception as e:
+            # 如果设置图标失败，不报错，继续运行
+            print(f"设置窗口图标失败: {e}")
+            pass
+    
+=======
+>>>>>>> 243eaa52a2752c94a13094706b1d7ec1b5515abf
     def get_selected_workflow_path(self):
         """获取选中的工作流目录路径"""
         selected = self.selected_workflow_dir.get()
